@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "gruvbox-feeq-light-chromium",
+  "version": "1.0",
+  "description": "https://github.com/fqqt/gruvbox-feeq/",
+  "theme": {
+    "colors": {
+      "omnibox_background": [251, 241, 199],
+      "omnibox_text": [79, 56, 41],
+      "button_background": [251, 241, 199],
+      "ntp_background": [251, 241, 199],
+      "ntp_text": [79, 56, 41],
+      "ntp_link": [180, 113, 9],
+      "ntp_link_underline": [169, 107, 44],
+      "ntp_header": [238, 224, 183],
+      "ntp_section": [244, 232, 190],
+      "ntp_section_text": [101, 71, 53],
+      "ntp_section_link": [108, 120, 46],
+      "ntp_section_link_underline": [111, 131, 82],
+      "frame": [242, 229, 188],
+      "frame_inactive": [242, 229, 188],
+      "toolbar": [251, 241, 199],
+      "toolbar_button_icon": [79, 56, 41],
+      "toolbar_text": [79, 56, 41],
+      "tab_text": [27, 27, 27],
+      "tab_background_text": [124, 111, 100],
+      "background_tab": [232, 221, 182],
+      "bookmark_text": [79, 56, 41]
+    }
+  }
+}
